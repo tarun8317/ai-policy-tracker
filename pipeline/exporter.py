@@ -15,16 +15,16 @@ def export_datasets(processed_records, output_dir="data"):
     """
     os.makedirs(output_dir, exist_ok=True)
     
-    # Enrich with sequential Record IDs
+    
     for idx, rec in enumerate(processed_records, start=1):
         rec["record_id"] = f"IN_AIPOL_{idx:03d}"
         
-        # Prepare secondary sources summary string for flat tabular exports
+        
         other_srcs = rec.get("other_sources", [])
         sec_names = [s["source_name"] for s in other_srcs if s["source_name"] != rec.get("source_name")]
         rec["secondary_sources_summary"] = ", ".join(sec_names) if sec_names else "None (Single Source)"
 
-    # Flattened DataFrame for CSV / XLSX
+    
     table_rows = []
     for rec in processed_records:
         table_rows.append({
@@ -62,7 +62,7 @@ def export_datasets(processed_records, output_dir="data"):
             
     print(f"Exported XLSX to: {xlsx_path}")
 
-    # 3. Export JSON (with rich nested object structure for frontend)
+    
     json_path = os.path.join(output_dir, "ai_policy_indian_states.json")
     with open(json_path, "w", encoding="utf-8") as f:
         json.dump(processed_records, f, indent=2, ensure_ascii=False)

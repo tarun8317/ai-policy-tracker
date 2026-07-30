@@ -109,18 +109,18 @@ def normalize_date(raw_date_str):
     
     raw_clean = str(raw_date_str).strip()
     
-    # Try ISO YYYY-MM-DD
+    
     iso_match = re.search(r'(\d{4})-(\d{2})-(\d{2})', raw_clean)
     if iso_match:
         return iso_match.group(0), "exact"
         
-    # Try DD/MM/YYYY or DD-MM-YYYY
+    
     dmy_match = re.search(r'(\d{1,2})[/-](\d{1,2})[/-](\d{4})', raw_clean)
     if dmy_match:
         day, month, year = dmy_match.groups()
         return f"{year}-{int(month):02d}-{int(day):02d}", "exact"
         
-    # Try Month YYYY (e.g. Sept 2024, July 2024, March 2025)
+    
     month_year_match = re.search(r'(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*[\s,-]+(\d{4})', raw_clean, re.I)
     if month_year_match:
         m_str, y_str = month_year_match.groups()
@@ -153,7 +153,7 @@ def classify_taxonomy(headline, summary=""):
             scores[cat] = score
             
     if scores:
-        # Return category with highest keyword hit count
+        
         sorted_cats = sorted(scores.items(), key=lambda x: x[1], reverse=True)
         return sorted_cats[0][0]
         
@@ -165,11 +165,11 @@ def clean_text(text):
     """
     if not text:
         return ""
-    # Strip HTML tags
+    
     clean = re.sub(r'<[^>]+>', '', text)
-    # Strip trailing news outlet attribution like "- The Hindu"
+    
     clean = re.sub(r'\s*-\s*[A-Z][A-Za-z\s]+$', '', clean)
-    # Strip extra whitespace
+    
     clean = re.sub(r'\s+', ' ', clean).strip()
     return clean
 
@@ -182,7 +182,7 @@ def normalize_record(raw_record):
     headline = clean_text(raw_record.get("headline", ""))
     summary = clean_text(raw_record.get("summary", ""))
     
-    # Classify taxonomy if missing or generic
+    
     category = raw_record.get("category")
     if not category or category == "Policy & Strategy":
         category = classify_taxonomy(headline, summary)

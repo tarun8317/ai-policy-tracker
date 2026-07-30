@@ -4,6 +4,7 @@ Deduplication engine that identifies duplicate news articles reporting on the sa
 Collapses duplicates into a canonical record while preserving secondary sources and URLs.
 """
 
+# pyrefly: ignore [missing-import]
 from rapidfuzz import fuzz
 from datetime import datetime
 import re
@@ -29,11 +30,11 @@ def is_duplicate(rec1, rec2, similarity_threshold=65.0, date_window_days=14):
     2. Fuzzy headline token set ratio similarity.
     3. Publication date proximity.
     """
-    # Rule 1: States must match
+    
     if rec1['state'] != rec2['state']:
         return False
         
-    # Rule 2: Headline similarity check
+    
     title1 = rec1['headline']
     title2 = rec2['headline']
     
@@ -41,17 +42,17 @@ def is_duplicate(rec1, rec2, similarity_threshold=65.0, date_window_days=14):
     token_sort_sim = fuzz.token_sort_ratio(title1.lower(), title2.lower())
     headline_sim = max(token_set_sim, token_sort_sim)
     
-    # Rule 3: Date proximity check
+    
     d1 = parse_iso_date(rec1['date'])
     d2 = parse_iso_date(rec2['date'])
     days_diff = abs((d1 - d2).days)
     
-    # Core keyword overlap
+    
     kw1 = extract_core_keywords(title1)
     kw2 = extract_core_keywords(title2)
     common_kws = kw1.intersection(kw2)
     
-    # High confidence match criteria
+    
     if headline_sim >= 80 and days_diff <= date_window_days:
         return True
         
@@ -69,7 +70,7 @@ def deduplicate_records(records):
     for rec in records:
         matched_cluster = None
         for cluster in clusters:
-            # Check against the canonical item of the cluster
+            
             canonical = cluster[0]
             if is_duplicate(canonical, rec):
                 matched_cluster = cluster
@@ -83,7 +84,7 @@ def deduplicate_records(records):
     deduplicated_results = []
     
     for idx, cluster in enumerate(clusters, start=1):
-        # Sort cluster items by headline length / detail
+        
         sorted_cluster = sorted(cluster, key=lambda r: (len(r['headline']) + len(r['summary'])), reverse=True)
         canonical = sorted_cluster[0].copy()
         

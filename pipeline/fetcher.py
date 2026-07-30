@@ -9,9 +9,10 @@ import urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime
 import re
+# pyrefly: ignore [missing-import]
 import feedparser
 
-# Curated seed dataset representing verified Indian State AI policy announcements (2023 - 2026)
+
 SEED_POLICY_RECORDS = [
     # Telangana
     {

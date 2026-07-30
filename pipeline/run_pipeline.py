@@ -44,7 +44,7 @@ def run_full_pipeline():
     summary = export_datasets(deduplicated_records, output_dir=target_dir)
 
     print("\n" + "=" * 60)
-    print(f"✅ Pipeline Completed Successfully!")
+    print(f"Pipeline Completed Successfully!")
     print(f"-> CSV Dataset: {summary['csv']}")
     print(f"-> XLSX Dataset: {summary['xlsx']}")
     print(f"-> JSON Dataset: {summary['json']}")
