@@ -1,0 +1,1076 @@
+[
+  {
+    "state": "Telangana",
+    "headline": "Telangana launches 200-acre AI City near Hyderabad and hosts Global AI Summit 2024",
+    "date": "2024-09-05",
+    "date_precision": "exact",
+    "source_name": "The Hindu",
+    "source_url": "https://www.thehindu.com/news/national/telangana/telangana-ai-city-hyderabad-global-ai-summit/article68609123.ece",
+    "summary": "Telangana Chief Minister announced 200 acres allocated for India's premier AI City near Hyderabad and inaugurated the Global AI Summit 2024.",
+    "category": "Infrastructure & CoE",
+    "raw_date": "Sept 5, 2024",
+    "dedup_group_id": "GRP_TELANGANA_001",
+    "collapsed_sources_count": 2,
+    "primary_source": "The Hindu",
+    "other_sources": [
+      {
+        "source_name": "The Hindu",
+        "source_url": "https://www.thehindu.com/news/national/telangana/telangana-ai-city-hyderabad-global-ai-summit/article68609123.ece",
+        "headline": "Telangana launches 200-acre AI City near Hyderabad and hosts Global AI Summit 2024",
+        "date": "2024-09-05"
+      },
+      {
+        "source_name": "TechCircle",
+        "source_url": "https://www.techcircle.in/2024/09/05/telangana-ai-hub-hyderabad-summit",
+        "headline": "Hyderabad to host Global AI Summit as Telangana unveils 200-acre AI Hub plans",
+        "date": "2024-09-05"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_001",
+    "secondary_sources_summary": "TechCircle"
+  },
+  {
+    "state": "Telangana",
+    "headline": "Telangana Government partners with Google to upskill youth in AI and deploy AI for agriculture",
+    "date": "2024-08-12",
+    "date_precision": "exact",
+    "source_name": "Deccan Chronicle",
+    "source_url": "https://www.deccanchronicle.com/nation/in-other-news/telangana-govt-google-mou-ai-skilling-1815234",
+    "summary": "Telangana government signed an MoU with Google to train youth in AI skills and pilot AI-based pest detection models for farmers.",
+    "category": "MoUs & Partnerships",
+    "raw_date": "12 Aug 2024",
+    "dedup_group_id": "GRP_TELANGANA_002",
+    "collapsed_sources_count": 1,
+    "primary_source": "Deccan Chronicle",
+    "other_sources": [
+      {
+        "source_name": "Deccan Chronicle",
+        "source_url": "https://www.deccanchronicle.com/nation/in-other-news/telangana-govt-google-mou-ai-skilling-1815234",
+        "headline": "Telangana Government partners with Google to upskill youth in AI and deploy AI for agriculture",
+        "date": "2024-08-12"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_002",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Telangana",
+    "headline": "Telangana Govt signs MoU with Meta for AI-driven public service delivery in e",
+    "date": "2024-09-06",
+    "date_precision": "exact",
+    "source_name": "Economic Times",
+    "source_url": "https://economictimes.indiatimes.com/tech/technology/telangana-meta-ai-mou-egovernance/articleshow/113115421.cms",
+    "summary": "Telangana collaborated with Meta to leverage open-source Llama models for enhancing citizen services across state departments.",
+    "category": "Governance & Public Services",
+    "raw_date": "2024-09-06",
+    "dedup_group_id": "GRP_TELANGANA_003",
+    "collapsed_sources_count": 1,
+    "primary_source": "Economic Times",
+    "other_sources": [
+      {
+        "source_name": "Economic Times",
+        "source_url": "https://economictimes.indiatimes.com/tech/technology/telangana-meta-ai-mou-egovernance/articleshow/113115421.cms",
+        "headline": "Telangana Govt signs MoU with Meta for AI-driven public service delivery in e",
+        "date": "2024-09-06"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_003",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Telangana",
+    "headline": "Telangana Health Dept deploys AI-powered diagnostic screening in 100 rural Primary Health Centres",
+    "date": "2025-01-20",
+    "date_precision": "exact",
+    "source_name": "Telangana Today",
+    "source_url": "https://telanganatoday.com/telangana-health-dept-ai-screening-rural-phcs",
+    "summary": "AI tools for early tuberculosis and diabetic retinopathy detection rolled out across 100 rural PHCs in Telangana.",
+    "category": "Governance & Public Services",
+    "raw_date": "Jan 20, 2025",
+    "dedup_group_id": "GRP_TELANGANA_004",
+    "collapsed_sources_count": 1,
+    "primary_source": "Telangana Today",
+    "other_sources": [
+      {
+        "source_name": "Telangana Today",
+        "source_url": "https://telanganatoday.com/telangana-health-dept-ai-screening-rural-phcs",
+        "headline": "Telangana Health Dept deploys AI-powered diagnostic screening in 100 rural Primary Health Centres",
+        "date": "2025-01-20"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_004",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Karnataka",
+    "headline": "Karnataka unveils draft AI Policy 2024-2029 focusing on ethics, talent & R&D",
+    "date": "2024-07-18",
+    "date_precision": "exact",
+    "source_name": "Deccan Herald",
+    "source_url": "https://www.deccanherald.com/india/karnataka/karnataka-draft-ai-policy-2024-2029-unveiled-3111452",
+    "summary": "Karnataka IT minister released the draft state AI policy setting guidelines for ethical AI, research funding, and startup incubation.",
+    "category": "Policy & Strategy",
+    "raw_date": "July 18, 2024",
+    "dedup_group_id": "GRP_KARNATAKA_005",
+    "collapsed_sources_count": 1,
+    "primary_source": "Deccan Herald",
+    "other_sources": [
+      {
+        "source_name": "Deccan Herald",
+        "source_url": "https://www.deccanherald.com/india/karnataka/karnataka-draft-ai-policy-2024-2029-unveiled-3111452",
+        "headline": "Karnataka unveils draft AI Policy 2024-2029 focusing on ethics, talent & R&D",
+        "date": "2024-07-18"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_005",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Karnataka",
+    "headline": "Karnataka launches draft Artificial Intelligence policy with focus on innovation and ethical AI",
+    "date": "2024-07-18",
+    "date_precision": "exact",
+    "source_name": "Indian Express",
+    "source_url": "https://indianexpress.com/article/cities/bangalore/karnataka-draft-artificial-intelligence-policy-innovation-9461234",
+    "summary": "State releases comprehensive draft policy framework to position Bengaluru as global AI capital.",
+    "category": "Policy & Strategy",
+    "raw_date": "18/07/2024",
+    "dedup_group_id": "GRP_KARNATAKA_006",
+    "collapsed_sources_count": 1,
+    "primary_source": "Indian Express",
+    "other_sources": [
+      {
+        "source_name": "Indian Express",
+        "source_url": "https://indianexpress.com/article/cities/bangalore/karnataka-draft-artificial-intelligence-policy-innovation-9461234",
+        "headline": "Karnataka launches draft Artificial Intelligence policy with focus on innovation and ethical AI",
+        "date": "2024-07-18"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_006",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Karnataka",
+    "headline": "Karnataka Budget 2025 allocates Rs 150 Crore for Centre for Generative AI in Bengaluru",
+    "date": "2025-02-14",
+    "date_precision": "exact",
+    "source_name": "Business Standard",
+    "source_url": "https://www.business-standard.com/economy/news/karnataka-budget-2025-allocates-150-cr-genai-centre-125021400892_1.html",
+    "summary": "Chief Minister allocates dedicated funds for building a state-backed Generative AI Center of Excellence in Bengaluru.",
+    "category": "Budget & Investments",
+    "raw_date": "Feb 14, 2025",
+    "dedup_group_id": "GRP_KARNATAKA_007",
+    "collapsed_sources_count": 1,
+    "primary_source": "Business Standard",
+    "other_sources": [
+      {
+        "source_name": "Business Standard",
+        "source_url": "https://www.business-standard.com/economy/news/karnataka-budget-2025-allocates-150-cr-genai-centre-125021400892_1.html",
+        "headline": "Karnataka Budget 2025 allocates Rs 150 Crore for Centre for Generative AI in Bengaluru",
+        "date": "2025-02-14"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_007",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Karnataka",
+    "headline": "Karnataka Police deploys AI-driven traffic monitoring and adaptive signal control in Bengaluru",
+    "date": "2024-04-22",
+    "date_precision": "exact",
+    "source_name": "The Hindu",
+    "source_url": "https://www.thehindu.com/news/cities/bangalore/bengaluru-traffic-police-ai-adaptive-signals/article68094312.ece",
+    "summary": "Bengaluru Traffic Police integrated AI camera sensors across 160 junctions to regulate traffic flow dynamically.",
+    "category": "Governance & Public Services",
+    "raw_date": "April 22, 2024",
+    "dedup_group_id": "GRP_KARNATAKA_008",
+    "collapsed_sources_count": 1,
+    "primary_source": "The Hindu",
+    "other_sources": [
+      {
+        "source_name": "The Hindu",
+        "source_url": "https://www.thehindu.com/news/cities/bangalore/bengaluru-traffic-police-ai-adaptive-signals/article68094312.ece",
+        "headline": "Karnataka Police deploys AI-driven traffic monitoring and adaptive signal control in Bengaluru",
+        "date": "2024-04-22"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_008",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Karnataka",
+    "headline": "Karnataka ties up with IISc to establish AI Research Center for Health Sciences",
+    "date": "2024-11-05",
+    "date_precision": "exact",
+    "source_name": "Livemint",
+    "source_url": "https://www.livemint.com/news/india/karnataka-iisc-ai-health-research-centre-11730812903.html",
+    "summary": "Karnataka Innovation & Technology Society partners with IISc for clinical AI model development and genomic data analysis.",
+    "category": "MoUs & Partnerships",
+    "raw_date": "Nov 5, 2024",
+    "dedup_group_id": "GRP_KARNATAKA_009",
+    "collapsed_sources_count": 1,
+    "primary_source": "Livemint",
+    "other_sources": [
+      {
+        "source_name": "Livemint",
+        "source_url": "https://www.livemint.com/news/india/karnataka-iisc-ai-health-research-centre-11730812903.html",
+        "headline": "Karnataka ties up with IISc to establish AI Research Center for Health Sciences",
+        "date": "2024-11-05"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_009",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Tamil Nadu",
+    "headline": "Tamil Nadu releases Safe and Ethical Artificial Intelligence Policy framework",
+    "date": "2024-01-30",
+    "date_precision": "exact",
+    "source_name": "The Hindu",
+    "source_url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-safe-ethical-ai-policy-framework/article67793140.ece",
+    "summary": "Tamil Nadu government released updated implementation roadmap for ethical AI evaluation and algorithmic audit in public services.",
+    "category": "Ethics & Governance",
+    "raw_date": "Jan 30, 2024",
+    "dedup_group_id": "GRP_TAMILNADU_010",
+    "collapsed_sources_count": 1,
+    "primary_source": "The Hindu",
+    "other_sources": [
+      {
+        "source_name": "The Hindu",
+        "source_url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-safe-ethical-ai-policy-framework/article67793140.ece",
+        "headline": "Tamil Nadu releases Safe and Ethical Artificial Intelligence Policy framework",
+        "date": "2024-01-30"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_010",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Tamil Nadu",
+    "headline": "Tamil Nadu e-Governance Agency (TNeGA) deploys AI chatbot Nambikkai for citizen services",
+    "date": "2023-09-18",
+    "date_precision": "exact",
+    "source_name": "Times of India",
+    "source_url": "https://timesofindia.indiatimes.com/city/chennai/tnega-ai-chatbot-nambikkai-citizen-services/articleshow/103756291.cms",
+    "summary": "TNeGA introduces AI-powered face recognition and conversational AI chatbot for automated grievance processing.",
+    "category": "Governance & Public Services",
+    "raw_date": "2023-09-18",
+    "dedup_group_id": "GRP_TAMILNADU_011",
+    "collapsed_sources_count": 1,
+    "primary_source": "Times of India",
+    "other_sources": [
+      {
+        "source_name": "Times of India",
+        "source_url": "https://timesofindia.indiatimes.com/city/chennai/tnega-ai-chatbot-nambikkai-citizen-services/articleshow/103756291.cms",
+        "headline": "Tamil Nadu e-Governance Agency (TNeGA) deploys AI chatbot Nambikkai for citizen services",
+        "date": "2023-09-18"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_011",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Tamil Nadu",
+    "headline": "Tamil Nadu announces AI & Deep Tech Hub in Chennai with Rs 100 Crore initial capital",
+    "date": "2024-10-12",
+    "date_precision": "exact",
+    "source_name": "Financial Express",
+    "source_url": "https://www.financialexpress.com/india-news/tamil-nadu-ai-deeptech-hub-chennai/3638921/",
+    "summary": "TN Industries Department announces specialized deep-tech park to foster AI hardware and software manufacturing.",
+    "category": "Infrastructure & CoE",
+    "raw_date": "Oct 12, 2024",
+    "dedup_group_id": "GRP_TAMILNADU_012",
+    "collapsed_sources_count": 1,
+    "primary_source": "Financial Express",
+    "other_sources": [
+      {
+        "source_name": "Financial Express",
+        "source_url": "https://www.financialexpress.com/india-news/tamil-nadu-ai-deeptech-hub-chennai/3638921/",
+        "headline": "Tamil Nadu announces AI & Deep Tech Hub in Chennai with Rs 100 Crore initial capital",
+        "date": "2024-10-12"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_012",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Tamil Nadu",
+    "headline": "Tamil Nadu Agriculture Dept pilots AI satellite crop yield monitoring across 15 districts",
+    "date": "2025-03-01",
+    "date_precision": "exact",
+    "source_name": "DT Next",
+    "source_url": "https://www.dtnext.in/news/tamilnadu/tn-agri-dept-ai-satellite-crop-monitoring-765123",
+    "summary": "AI satellite imaging pipeline deployed to assess drought impact and automate crop insurance claim verification.",
+    "category": "Governance & Public Services",
+    "raw_date": "March 2025",
+    "dedup_group_id": "GRP_TAMILNADU_013",
+    "collapsed_sources_count": 1,
+    "primary_source": "DT Next",
+    "other_sources": [
+      {
+        "source_name": "DT Next",
+        "source_url": "https://www.dtnext.in/news/tamilnadu/tn-agri-dept-ai-satellite-crop-monitoring-765123",
+        "headline": "Tamil Nadu Agriculture Dept pilots AI satellite crop yield monitoring across 15 districts",
+        "date": "2025-03-01"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_013",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Maharashtra",
+    "headline": "Maharashtra Govt establishes AI Innovation Institute in Mumbai in partnership with WEF",
+    "date": "2024-02-20",
+    "date_precision": "exact",
+    "source_name": "Economic Times",
+    "source_url": "https://economictimes.indiatimes.com/tech/technology/maharashtra-wef-ai-innovation-centre-mumbai/articleshow/107854120.cms",
+    "summary": "World Economic Forum and Maharashtra state government set up C4IR center focused on AI applications in healthcare and urban mobility.",
+    "category": "Infrastructure & CoE",
+    "raw_date": "Feb 20, 2024",
+    "dedup_group_id": "GRP_MAHARASHTRA_014",
+    "collapsed_sources_count": 1,
+    "primary_source": "Economic Times",
+    "other_sources": [
+      {
+        "source_name": "Economic Times",
+        "source_url": "https://economictimes.indiatimes.com/tech/technology/maharashtra-wef-ai-innovation-centre-mumbai/articleshow/107854120.cms",
+        "headline": "Maharashtra Govt establishes AI Innovation Institute in Mumbai in partnership with WEF",
+        "date": "2024-02-20"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_014",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Maharashtra",
+    "headline": "WEF and Maharashtra Government inaugurate AI Center in Mumbai",
+    "date": "2024-02-21",
+    "date_precision": "exact",
+    "source_name": "Business Today",
+    "source_url": "https://www.businesstoday.in/technology/news/story/wef-maharashtra-ai-centre-mumbai-inaugurated-418342-2024-02-21",
+    "summary": "Maharashtra inaugurates Joint Center for Fourth Industrial Revolution (C4IR) for AI policy prototyping.",
+    "category": "Infrastructure & CoE",
+    "raw_date": "2024-02-21",
+    "dedup_group_id": "GRP_MAHARASHTRA_015",
+    "collapsed_sources_count": 1,
+    "primary_source": "Business Today",
+    "other_sources": [
+      {
+        "source_name": "Business Today",
+        "source_url": "https://www.businesstoday.in/technology/news/story/wef-maharashtra-ai-centre-mumbai-inaugurated-418342-2024-02-21",
+        "headline": "WEF and Maharashtra Government inaugurate AI Center in Mumbai",
+        "date": "2024-02-21"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_015",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Maharashtra",
+    "headline": "Maharashtra Police implements AI facial recognition system for missing persons tracking",
+    "date": "2023-12-05",
+    "date_precision": "exact",
+    "source_name": "Hindustan Times",
+    "source_url": "https://www.hindustantimes.com/cities/mumbai-news/maharashtra-police-ai-facial-recognition-system-10170176823.html",
+    "summary": "State police department rolls out AI-enabled computer vision platform linking CCTV networks with missing persons database.",
+    "category": "Governance & Public Services",
+    "raw_date": "Dec 5, 2023",
+    "dedup_group_id": "GRP_MAHARASHTRA_016",
+    "collapsed_sources_count": 1,
+    "primary_source": "Hindustan Times",
+    "other_sources": [
+      {
+        "source_name": "Hindustan Times",
+        "source_url": "https://www.hindustantimes.com/cities/mumbai-news/maharashtra-police-ai-facial-recognition-system-10170176823.html",
+        "headline": "Maharashtra Police implements AI facial recognition system for missing persons tracking",
+        "date": "2023-12-05"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_016",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Maharashtra",
+    "headline": "Maharashtra state budget earmarks Rs 200 Crore for AI enablement in healthcare and agriculture",
+    "date": "2024-03-10",
+    "date_precision": "exact",
+    "source_name": "Indian Express",
+    "source_url": "https://indianexpress.com/article/cities/mumbai/maharashtra-budget-2024-ai-allocation-healthcare-agriculture-9198342",
+    "summary": "State budget allocates specific capital expenditure for AI infrastructure in government district hospitals and smart farming.",
+    "category": "Budget & Investments",
+    "raw_date": "10/03/2024",
+    "dedup_group_id": "GRP_MAHARASHTRA_017",
+    "collapsed_sources_count": 1,
+    "primary_source": "Indian Express",
+    "other_sources": [
+      {
+        "source_name": "Indian Express",
+        "source_url": "https://indianexpress.com/article/cities/mumbai/maharashtra-budget-2024-ai-allocation-healthcare-agriculture-9198342",
+        "headline": "Maharashtra state budget earmarks Rs 200 Crore for AI enablement in healthcare and agriculture",
+        "date": "2024-03-10"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_017",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Maharashtra",
+    "headline": "Maharashtra signs MoU with Microsoft to train 100,000 students in Artificial Intelligence",
+    "date": "2024-06-15",
+    "date_precision": "exact",
+    "source_name": "NDTV",
+    "source_url": "https://www.ndtv.com/education/maharashtra-govt-microsoft-mou-ai-skilling-students-5891234",
+    "summary": "Partnership aims to deliver foundational AI and machine learning certifications across state vocational institutes.",
+    "category": "Skills & Talent",
+    "raw_date": "June 15, 2024",
+    "dedup_group_id": "GRP_MAHARASHTRA_018",
+    "collapsed_sources_count": 1,
+    "primary_source": "NDTV",
+    "other_sources": [
+      {
+        "source_name": "NDTV",
+        "source_url": "https://www.ndtv.com/education/maharashtra-govt-microsoft-mou-ai-skilling-students-5891234",
+        "headline": "Maharashtra signs MoU with Microsoft to train 100,000 students in Artificial Intelligence",
+        "date": "2024-06-15"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_018",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "headline": "Uttar Pradesh Government announces India's first AI City in Lucknow",
+    "date": "2023-12-26",
+    "date_precision": "exact",
+    "source_name": "NDTV",
+    "source_url": "https://www.ndtv.com/india-news/lucknow-to-be-indias-first-ai-city-uttar-pradesh-govt-4745123",
+    "summary": "UP Housing Board issued EOI for developing a 40-acre dedicated AI City hub in Lucknow to attract tech majors.",
+    "category": "Infrastructure & CoE",
+    "raw_date": "Dec 26, 2023",
+    "dedup_group_id": "GRP_UTTARPRADESH_019",
+    "collapsed_sources_count": 2,
+    "primary_source": "NDTV",
+    "other_sources": [
+      {
+        "source_name": "NDTV",
+        "source_url": "https://www.ndtv.com/india-news/lucknow-to-be-indias-first-ai-city-uttar-pradesh-govt-4745123",
+        "headline": "Uttar Pradesh Government announces India's first AI City in Lucknow",
+        "date": "2023-12-26"
+      },
+      {
+        "source_name": "Business Standard",
+        "source_url": "https://www.business-standard.com/economy/news/up-government-approves-plans-for-india-s-first-ai-city-in-lucknow-123122700342_1.html",
+        "headline": "Lucknow to be developed as India's first AI City, announces UP Housing Board",
+        "date": "2023-12-27"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_019",
+    "secondary_sources_summary": "Business Standard"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "headline": "UP Govt partners with IIT Kanpur to deploy AI tools for Smart City traffic management",
+    "date": "2024-05-14",
+    "date_precision": "exact",
+    "source_name": "Times of India",
+    "source_url": "https://timesofindia.indiatimes.com/city/kanpur/up-govt-iit-kanpur-ai-traffic-smart-city/articleshow/110112345.cms",
+    "summary": "IIT Kanpur designed AI algorithms implemented across Lucknow, Kanpur, and Varanasi smart city control rooms.",
+    "category": "Governance & Public Services",
+    "raw_date": "May 14, 2024",
+    "dedup_group_id": "GRP_UTTARPRADESH_020",
+    "collapsed_sources_count": 1,
+    "primary_source": "Times of India",
+    "other_sources": [
+      {
+        "source_name": "Times of India",
+        "source_url": "https://timesofindia.indiatimes.com/city/kanpur/up-govt-iit-kanpur-ai-traffic-smart-city/articleshow/110112345.cms",
+        "headline": "UP Govt partners with IIT Kanpur to deploy AI tools for Smart City traffic management",
+        "date": "2024-05-14"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_020",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "headline": "Uttar Pradesh launches AI-based attendance and grading system in 50,000 primary schools",
+    "date": "2024-09-22",
+    "date_precision": "exact",
+    "source_name": "Hindustan Times",
+    "source_url": "https://www.hindustantimes.com/education/news/up-basic-education-dept-ai-facial-attendance-primary-schools-101727001234.html",
+    "summary": "UP Basic Education Department rolls out facial recognition app to track student attendance and automate assessment scanning.",
+    "category": "Skills & Talent",
+    "raw_date": "2024-09-22",
+    "dedup_group_id": "GRP_UTTARPRADESH_021",
+    "collapsed_sources_count": 1,
+    "primary_source": "Hindustan Times",
+    "other_sources": [
+      {
+        "source_name": "Hindustan Times",
+        "source_url": "https://www.hindustantimes.com/education/news/up-basic-education-dept-ai-facial-attendance-primary-schools-101727001234.html",
+        "headline": "Uttar Pradesh launches AI-based attendance and grading system in 50,000 primary schools",
+        "date": "2024-09-22"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_021",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Uttar Pradesh",
+    "headline": "UP Cabinet approves Rs 500 Crore incentive fund for AI & Semiconductor manufacturing",
+    "date": "2025-01-10",
+    "date_precision": "exact",
+    "source_name": "Financial Express",
+    "source_url": "https://www.financialexpress.com/india-news/up-cabinet-approves-500-cr-ai-semiconductor-fund/3709123/",
+    "summary": "Incentive scheme designed to subsidize land, power, and R&D for AI hardware setups along the Yamuna Expressway.",
+    "category": "Budget & Investments",
+    "raw_date": "Jan 10, 2025",
+    "dedup_group_id": "GRP_UTTARPRADESH_022",
+    "collapsed_sources_count": 1,
+    "primary_source": "Financial Express",
+    "other_sources": [
+      {
+        "source_name": "Financial Express",
+        "source_url": "https://www.financialexpress.com/india-news/up-cabinet-approves-500-cr-ai-semiconductor-fund/3709123/",
+        "headline": "UP Cabinet approves Rs 500 Crore incentive fund for AI & Semiconductor manufacturing",
+        "date": "2025-01-10"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_022",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Kerala",
+    "headline": "Kerala hosts India's first International GenAI Conclave in Kochi with IBM partnership",
+    "date": "2024-07-03",
+    "date_precision": "exact",
+    "source_name": "The Hindu",
+    "source_url": "https://www.thehindu.com/news/national/kerala/kerala-hosts-international-genai-conclave-kochi-ibm/article68361234.ece",
+    "summary": "Two-day conclave organized by Kerala Industrial Development Corporation and IBM brought global experts to discuss GenAI adoption.",
+    "category": "MoUs & Partnerships",
+    "raw_date": "July 3, 2024",
+    "dedup_group_id": "GRP_KERALA_023",
+    "collapsed_sources_count": 1,
+    "primary_source": "The Hindu",
+    "other_sources": [
+      {
+        "source_name": "The Hindu",
+        "source_url": "https://www.thehindu.com/news/national/kerala/kerala-hosts-international-genai-conclave-kochi-ibm/article68361234.ece",
+        "headline": "Kerala hosts India's first International GenAI Conclave in Kochi with IBM partnership",
+        "date": "2024-07-03"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_023",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Kerala",
+    "headline": "Kerala Govt and IBM co-host GenAI Conclave in Kochi to boost AI ecosystem",
+    "date": "2024-07-03",
+    "date_precision": "exact",
+    "source_name": "Financial Express",
+    "source_url": "https://www.financialexpress.com/business/tech-kerala-ibm-genai-conclave-kochi-3543123/",
+    "summary": "Kerala Chief Minister inaugurates international conference on Generative AI capabilities for state industries.",
+    "category": "MoUs & Partnerships",
+    "raw_date": "2024-07-03",
+    "dedup_group_id": "GRP_KERALA_024",
+    "collapsed_sources_count": 1,
+    "primary_source": "Financial Express",
+    "other_sources": [
+      {
+        "source_name": "Financial Express",
+        "source_url": "https://www.financialexpress.com/business/tech-kerala-ibm-genai-conclave-kochi-3543123/",
+        "headline": "Kerala Govt and IBM co-host GenAI Conclave in Kochi to boost AI ecosystem",
+        "date": "2024-07-03"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_024",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Kerala",
+    "headline": "Kerala introduces AI teacher Iris and integrates AI literacy into school curriculum",
+    "date": "2024-03-04",
+    "date_precision": "exact",
+    "source_name": "NDTV",
+    "source_url": "https://www.ndtv.com/education/kerala-school-unveils-iris-indias-first-generative-ai-teacher-robot-5174123",
+    "summary": "KTCT Higher Secondary School in Thiruvananthapuram unveiled AI humanoid teacher Iris developed under Atal Tinkering Lab.",
+    "category": "Skills & Talent",
+    "raw_date": "March 4, 2024",
+    "dedup_group_id": "GRP_KERALA_025",
+    "collapsed_sources_count": 1,
+    "primary_source": "NDTV",
+    "other_sources": [
+      {
+        "source_name": "NDTV",
+        "source_url": "https://www.ndtv.com/education/kerala-school-unveils-iris-indias-first-generative-ai-teacher-robot-5174123",
+        "headline": "Kerala introduces AI teacher Iris and integrates AI literacy into school curriculum",
+        "date": "2024-03-04"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_025",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Kerala",
+    "headline": "Kerala State IT Department releases draft AI Governance Guidelines",
+    "date": "2024-11-18",
+    "date_precision": "exact",
+    "source_name": "Mathrubhumi",
+    "source_url": "https://english.mathrubhumi.com/news/kerala/kerala-it-dept-ai-governance-guidelines-draft-1.10089123",
+    "summary": "Draft guidelines outline privacy safeguards, data sovereignty, and algorithmic bias prevention for state IT projects.",
+    "category": "Ethics & Governance",
+    "raw_date": "Nov 18, 2024",
+    "dedup_group_id": "GRP_KERALA_026",
+    "collapsed_sources_count": 1,
+    "primary_source": "Mathrubhumi",
+    "other_sources": [
+      {
+        "source_name": "Mathrubhumi",
+        "source_url": "https://english.mathrubhumi.com/news/kerala/kerala-it-dept-ai-governance-guidelines-draft-1.10089123",
+        "headline": "Kerala State IT Department releases draft AI Governance Guidelines",
+        "date": "2024-11-18"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_026",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Gujarat",
+    "headline": "Gujarat Government plans AI Tech Park in GIFT City, Gandhinagar",
+    "date": "2024-04-05",
+    "date_precision": "exact",
+    "source_name": "Business Standard",
+    "source_url": "https://www.business-standard.com/economy/news/gujarat-govt-plans-ai-tech-park-gift-city-gandhinagar-124040500123_1.html",
+    "summary": "Gujarat International Finance Tec-City to host dedicated Artificial Intelligence innovation zone for fin-tech.",
+    "category": "Infrastructure & CoE",
+    "raw_date": "April 5, 2024",
+    "dedup_group_id": "GRP_GUJARAT_027",
+    "collapsed_sources_count": 1,
+    "primary_source": "Business Standard",
+    "other_sources": [
+      {
+        "source_name": "Business Standard",
+        "source_url": "https://www.business-standard.com/economy/news/gujarat-govt-plans-ai-tech-park-gift-city-gandhinagar-124040500123_1.html",
+        "headline": "Gujarat Government plans AI Tech Park in GIFT City, Gandhinagar",
+        "date": "2024-04-05"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_027",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Gujarat",
+    "headline": "Gujarat State Police launches AI video analytics for riverfront and traffic monitoring",
+    "date": "2023-10-14",
+    "date_precision": "exact",
+    "source_name": "Times of India",
+    "source_url": "https://timesofindia.indiatimes.com/city/ahmedabad/gujarat-police-ai-video-analytics-traffic-monitoring/articleshow/104412345.cms",
+    "summary": "Ahmedabad Police integrated automated license plate recognition and crowd density monitoring powered by AI.",
+    "category": "Governance & Public Services",
+    "raw_date": "Oct 14, 2023",
+    "dedup_group_id": "GRP_GUJARAT_028",
+    "collapsed_sources_count": 1,
+    "primary_source": "Times of India",
+    "other_sources": [
+      {
+        "source_name": "Times of India",
+        "source_url": "https://timesofindia.indiatimes.com/city/ahmedabad/gujarat-police-ai-video-analytics-traffic-monitoring/articleshow/104412345.cms",
+        "headline": "Gujarat State Police launches AI video analytics for riverfront and traffic monitoring",
+        "date": "2023-10-14"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_028",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Odisha",
+    "headline": "Odisha Government launches AI for Youth program and AI portal for public services",
+    "date": "2023-05-29",
+    "date_precision": "exact",
+    "source_name": "The Pioneer",
+    "source_url": "https://www.dailypioneer.com/2023/state-editions/odisha-govt-launches-ai-for-youth-program.html",
+    "summary": "State IT Department launched 'AI for Youth' initiative in collaboration with Intel India to train high school students.",
+    "category": "Skills & Talent",
+    "raw_date": "May 29, 2023",
+    "dedup_group_id": "GRP_ODISHA_029",
+    "collapsed_sources_count": 1,
+    "primary_source": "The Pioneer",
+    "other_sources": [
+      {
+        "source_name": "The Pioneer",
+        "source_url": "https://www.dailypioneer.com/2023/state-editions/odisha-govt-launches-ai-for-youth-program.html",
+        "headline": "Odisha Government launches AI for Youth program and AI portal for public services",
+        "date": "2023-05-29"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_029",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Odisha",
+    "headline": "Odisha State Disaster Management Authority deploys AI early warning models for cyclone prediction",
+    "date": "2024-06-08",
+    "date_precision": "exact",
+    "source_name": "Telegraph India",
+    "source_url": "https://www.telegraphindia.com/odisha/osdma-deploys-ai-models-cyclone-flood-prediction/cid/2025123",
+    "summary": "OSDMA partnered with regional weather institutes to run predictive AI simulation models for coastal evacuations.",
+    "category": "Governance & Public Services",
+    "raw_date": "June 8, 2024",
+    "dedup_group_id": "GRP_ODISHA_030",
+    "collapsed_sources_count": 1,
+    "primary_source": "Telegraph India",
+    "other_sources": [
+      {
+        "source_name": "Telegraph India",
+        "source_url": "https://www.telegraphindia.com/odisha/osdma-deploys-ai-models-cyclone-flood-prediction/cid/2025123",
+        "headline": "Odisha State Disaster Management Authority deploys AI early warning models for cyclone prediction",
+        "date": "2024-06-08"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_030",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Telangana",
+    "headline": "Telangana working with consultants on AI integration in governance: official",
+    "date": "2026-07-02",
+    "date_precision": "exact",
+    "source_name": "The Hindu",
+    "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT25KWVROWkxWVk1DVmR4cHhQbWZqMnhZNVhxanJjVnRRSEZVdGtic1p3eDNwS2o3WVNVbTloMHhhclNoVnh6S096YkpfLU0yVzFZNm9yQ2ZpTTlsTGNQa2JHNm94eGlRbzNHd2ZNVVlQM2NqaXZwckN3X1VDTFZjVDA5bXdBYVZLNW13TkxFV25jcjNRUmdDSWxoVGZaTmdpdWZFS0tfZ0xURlpSU0NHYjdVZ1p1eC1EODlQeGt5b1ljUHZLRjVueDY3VjU4WWNxUGdCUGZkQ0VrZ9IB4AFBVV95cUxOZGU0dHNtd1B2OXVCMVVxYnVmdjVoS3BSbkhRX25oRU9DY21CSHBkeTU4REFnOEV4dDdTTkpycUtUVWlSVDBQc0Q3c1oyM1gwdTd6RlRYVXhRTzNETWVIcUR5eTFlaEFzLVZveDBFQ3BaS2JjN1dwUVF2TmJscVRyUG9IZjZLdXRMR2w2S01RVm03MGRFdnF5dzJ4ajBIVVpGdVhJSFpQUEFiUEI0SmFxMUhNdEpfdi13MjUtc0VNQ01YN0IyNWlRUmNycURZNXNtVEVnUDE0UFdJNFdsTUh2Nw?oc=5",
+    "summary": "Telangana working with consultants on AI integration in governance: official&nbsp;&nbsp;The Hindu",
+    "category": "Policy & Strategy",
+    "raw_date": "2026-07-02",
+    "dedup_group_id": "GRP_TELANGANA_031",
+    "collapsed_sources_count": 1,
+    "primary_source": "The Hindu",
+    "other_sources": [
+      {
+        "source_name": "The Hindu",
+        "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT25KWVROWkxWVk1DVmR4cHhQbWZqMnhZNVhxanJjVnRRSEZVdGtic1p3eDNwS2o3WVNVbTloMHhhclNoVnh6S096YkpfLU0yVzFZNm9yQ2ZpTTlsTGNQa2JHNm94eGlRbzNHd2ZNVVlQM2NqaXZwckN3X1VDTFZjVDA5bXdBYVZLNW13TkxFV25jcjNRUmdDSWxoVGZaTmdpdWZFS0tfZ0xURlpSU0NHYjdVZ1p1eC1EODlQeGt5b1ljUHZLRjVueDY3VjU4WWNxUGdCUGZkQ0VrZ9IB4AFBVV95cUxOZGU0dHNtd1B2OXVCMVVxYnVmdjVoS3BSbkhRX25oRU9DY21CSHBkeTU4REFnOEV4dDdTTkpycUtUVWlSVDBQc0Q3c1oyM1gwdTd6RlRYVXhRTzNETWVIcUR5eTFlaEFzLVZveDBFQ3BaS2JjN1dwUVF2TmJscVRyUG9IZjZLdXRMR2w2S01RVm03MGRFdnF5dzJ4ajBIVVpGdVhJSFpQUEFiUEI0SmFxMUhNdEpfdi13MjUtc0VNQ01YN0IyNWlRUmNycURZNXNtVEVnUDE0UFdJNFdsTUh2Nw?oc=5",
+        "headline": "Telangana working with consultants on AI integration in governance: official",
+        "date": "2026-07-02"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_031",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Telangana",
+    "headline": "86 pc Indian employees use AI, but ROI and governance lag: Report - telanganatoday.com",
+    "date": "2026-05-11",
+    "date_precision": "exact",
+    "source_name": "telanganatoday.com",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSFdpVkZFcWJ0eENpWHhQZGNvdjZPdTdLdlVqZTdiY2pxa1NvV05XNkVNWk80NnpqelFTZExILWtJZFYzMHNiUFhyMVlEWGI2WXVmU3hMekxKbnBObVc4Y0xEVmE0SVhXWEdnRnZOX1F1ZG9hR09VOThDZ3BjbnVjQTJ5b1JiVkNwUFJLQXc0amUxUi12?oc=5",
+    "summary": "86 pc Indian employees use AI, but ROI and governance lag: Report&nbsp;&nbsp;telanganatoday.com",
+    "category": "Policy & Strategy",
+    "raw_date": "2026-05-11",
+    "dedup_group_id": "GRP_TELANGANA_032",
+    "collapsed_sources_count": 1,
+    "primary_source": "telanganatoday.com",
+    "other_sources": [
+      {
+        "source_name": "telanganatoday.com",
+        "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSFdpVkZFcWJ0eENpWHhQZGNvdjZPdTdLdlVqZTdiY2pxa1NvV05XNkVNWk80NnpqelFTZExILWtJZFYzMHNiUFhyMVlEWGI2WXVmU3hMekxKbnBObVc4Y0xEVmE0SVhXWEdnRnZOX1F1ZG9hR09VOThDZ3BjbnVjQTJ5b1JiVkNwUFJLQXc0amUxUi12?oc=5",
+        "headline": "86 pc Indian employees use AI, but ROI and governance lag: Report - telanganatoday.com",
+        "date": "2026-05-11"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_032",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Telangana",
+    "headline": "Telangana Chief Minister Anumula Revanth Reddy has been invited to speak at a first of its kind AI Policy Symposium hosted by Harvard Kennedy School on March 27. He will address “AI as Infrastructure & Compute Power: Impact on Livability & Workforce,” t - linkedin.com",
+    "date": "2026-02-22",
+    "date_precision": "exact",
+    "source_name": "linkedin.com",
+    "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTHI1Z1JydFJjRXg5X2dUTEFvRXpIWHg2OFg5UDc0cjJkYV9VTV9iV2szUXZhZmVNcDZLUW5KX0lEYlpwOFAtLVRWLVI1SjB3RW1XcGlfUFNpUFQ1SGN3WjBQdU53amEweXN3SjFQUDRBclBDRGNsOVpMNC1pajJxNmcwUWthR1pvWEF1TFh1eDZUMmx5eTEwVFdPXzNuNlJKUF9YSEJ4VkloUGFaUEJCRmlhSVoyTWFGSWVVNEJCcmE?oc=5",
+    "summary": "Telangana Chief Minister Anumula Revanth Reddy has been invited to speak at a first of its kind AI Policy Symposium hosted by Harvard Kennedy School on March 27. He will address “AI as Infrastructure & Compute Power: Impact on Livability & Workforce,” t&nbsp;&nbsp;linkedin.com",
+    "category": "Policy & Strategy",
+    "raw_date": "2026-02-22",
+    "dedup_group_id": "GRP_TELANGANA_033",
+    "collapsed_sources_count": 1,
+    "primary_source": "linkedin.com",
+    "other_sources": [
+      {
+        "source_name": "linkedin.com",
+        "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTHI1Z1JydFJjRXg5X2dUTEFvRXpIWHg2OFg5UDc0cjJkYV9VTV9iV2szUXZhZmVNcDZLUW5KX0lEYlpwOFAtLVRWLVI1SjB3RW1XcGlfUFNpUFQ1SGN3WjBQdU53amEweXN3SjFQUDRBclBDRGNsOVpMNC1pajJxNmcwUWthR1pvWEF1TFh1eDZUMmx5eTEwVFdPXzNuNlJKUF9YSEJ4VkloUGFaUEJCRmlhSVoyTWFGSWVVNEJCcmE?oc=5",
+        "headline": "Telangana Chief Minister Anumula Revanth Reddy has been invited to speak at a first of its kind AI Policy Symposium hosted by Harvard Kennedy School on March 27. He will address “AI as Infrastructure & Compute Power: Impact on Livability & Workforce,” t - linkedin.com",
+        "date": "2026-02-22"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_033",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Telangana",
+    "headline": "Telangana CM proposes AI tax to support workers hit by automation - Storyboard18",
+    "date": "2026-03-28",
+    "date_precision": "exact",
+    "source_name": "Storyboard18",
+    "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLXFWdWplSWxvc0k1cEVjREpkYnNUYlNpS0JJWVlaazVpTWV2aFRNUzdKUXZvMEpDbnk5QUVpRkRCVnY5MXhodmVES2ZRTmw1cDFFMkNqeE5YMVJEbFJHbTQydlczNzFKYUZYdmt6bXJHbkFTTWNmbVMzdUw5UHRsR1NUWkp6amdzMjNHZzdYbllQMEYzOFJsZkd2OWE4aVNsVTg4NHM3OVM5dDhZaHdoREVBbUh5eWViVHAxMFZ5bW4zZ9IBxwFBVV95cUxPRmUwajRpUE9fZGhBb0d6ckh1cHM0YWIzN1RlR2xDY1Q2elRqQ28ydzJuVE5zVGVPM2JlSEc0X2ZOWWI2RlpGQlh3Vy1rbXA0MlJIZXo3dTJfdDhXWHpaZW50WWFzT0h2cmxNQXEwVlFVb0E2YzljbEsyQkk1dnNVU3JUVDVWVnJSRXd6Y0lqcTJYNlBtOWdYVWtmSmtZVWhVb2YwS0hDaWlBV2tueDdYdlNoa1Flc3ZnX05mQTNFZGYxaE85eFhR?oc=5",
+    "summary": "Telangana CM proposes AI tax to support workers hit by automation&nbsp;&nbsp;Storyboard18",
+    "category": "Policy & Strategy",
+    "raw_date": "2026-03-28",
+    "dedup_group_id": "GRP_TELANGANA_034",
+    "collapsed_sources_count": 1,
+    "primary_source": "Storyboard18",
+    "other_sources": [
+      {
+        "source_name": "Storyboard18",
+        "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLXFWdWplSWxvc0k1cEVjREpkYnNUYlNpS0JJWVlaazVpTWV2aFRNUzdKUXZvMEpDbnk5QUVpRkRCVnY5MXhodmVES2ZRTmw1cDFFMkNqeE5YMVJEbFJHbTQydlczNzFKYUZYdmt6bXJHbkFTTWNmbVMzdUw5UHRsR1NUWkp6amdzMjNHZzdYbllQMEYzOFJsZkd2OWE4aVNsVTg4NHM3OVM5dDhZaHdoREVBbUh5eWViVHAxMFZ5bW4zZ9IBxwFBVV95cUxPRmUwajRpUE9fZGhBb0d6ckh1cHM0YWIzN1RlR2xDY1Q2elRqQ28ydzJuVE5zVGVPM2JlSEc0X2ZOWWI2RlpGQlh3Vy1rbXA0MlJIZXo3dTJfdDhXWHpaZW50WWFzT0h2cmxNQXEwVlFVb0E2YzljbEsyQkk1dnNVU3JUVDVWVnJSRXd6Y0lqcTJYNlBtOWdYVWtmSmtZVWhVb2YwS0hDaWlBV2tueDdYdlNoa1Flc3ZnX05mQTNFZGYxaE85eFhR?oc=5",
+        "headline": "Telangana CM proposes AI tax to support workers hit by automation - Storyboard18",
+        "date": "2026-03-28"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_034",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Karnataka",
+    "headline": "Karnataka announces India's first government-led AI University; AI education from Class VI",
+    "date": "2026-07-15",
+    "date_precision": "exact",
+    "source_name": "ET Education",
+    "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjZxRHFvaW9hQXM5OFFlMWI5bU1YYmVseFJhWnhZSFJEREVwMXhIMmFoTmVBcy1vRXVkcGpSTEVNcWRGQkdNbVRVdExsZ3hSTFM4WXZqWUhWbUVUcHJSV05DMnZaNFdOX3BDUGFFcnZBWTNPWkc3UjlrZmJybHN0allpRDQwbl84WUlhdE1CUzdpQnNFbEk2dURJR1ZvbFlIcEdFUktRX2g5TWg5dmdSSC1zWnJjeEx6Nk5pWGREUEZrX09uVlhzRXBfWXdYMm1aT0tDZjBSUVg3c0dkdnRtUjlZQklpTUROWDhndUtiY3NZMEp3NHd1VWpPSjNXVUU?oc=5",
+    "summary": "Karnataka announces India's first government-led AI University; AI education from Class VI&nbsp;&nbsp;ET Education",
+    "category": "Skills & Talent",
+    "raw_date": "2026-07-15",
+    "dedup_group_id": "GRP_KARNATAKA_035",
+    "collapsed_sources_count": 1,
+    "primary_source": "ET Education",
+    "other_sources": [
+      {
+        "source_name": "ET Education",
+        "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjZxRHFvaW9hQXM5OFFlMWI5bU1YYmVseFJhWnhZSFJEREVwMXhIMmFoTmVBcy1vRXVkcGpSTEVNcWRGQkdNbVRVdExsZ3hSTFM4WXZqWUhWbUVUcHJSV05DMnZaNFdOX3BDUGFFcnZBWTNPWkc3UjlrZmJybHN0allpRDQwbl84WUlhdE1CUzdpQnNFbEk2dURJR1ZvbFlIcEdFUktRX2g5TWg5dmdSSC1zWnJjeEx6Nk5pWGREUEZrX09uVlhzRXBfWXdYMm1aT0tDZjBSUVg3c0dkdnRtUjlZQklpTUROWDhndUtiY3NZMEp3NHd1VWpPSjNXVUU?oc=5",
+        "headline": "Karnataka announces India's first government-led AI University; AI education from Class VI",
+        "date": "2026-07-15"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_035",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Karnataka",
+    "headline": "Karnataka to roll out comprehensive data centre policy to support infra requirements of AI",
+    "date": "2026-07-15",
+    "date_precision": "exact",
+    "source_name": "The Economic Times",
+    "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQzdPc0NvSFRlUHFjSVBvS0o2VUJ0MXRLRkx0aV9XMGNvVENpQ2lsM1BjV0dubTFVVER1U2xwclFkLUdteGFQOWxTY3RGSlRfT2tfOTZ2bWRndF81RHV6WWpzTExDdjg2N2dWeWl6amF6Q2xUTHQ5LU9xd09wMk5JWUJPMmtkME5XM3R3UW5yTDdiNFFnbDl4VmR4SWVsRzZpcmpIWnNReHRlbl9WbXdFTXpCN3dRQXozQkpIU2VHcFhFb2VnekVYUTRWQnFoV2F6SEJqMXFCNTBIVUdOMl91X3FBdWRJc28zaVdmcDlUbThXczE5VXhQMWFOOFA0ZVhGMGo00gGIAkFVX3lxTE9Hel9ndEN1M1A0MlVwSlRGLWFGOHRfV0hRTnk2ampCbjhHWmxHbmVxemgxS2luX01SdjJ2X0xIaWJyZTZBMnF5T3pfazkzTVIxTGM0NGtSa0tQY2NuZVluY00wRlFpUFdnbDBwMnl0ZWtJMC1RNWQ1eDRxd1lDUjNZRGN5dW1Hb0VKXzVQclFVbGdRX3N0dEQ2Rk1ybTd4WXJfZko4Z3puUkMxRXVFNGJUNEduSnFfeV9KNFpXR1BFeENYYS05TWZQMzBEUmI3dnNzTUpCZTlxSEFLRkszYkE5dkVpbFRZeU9QX29iNU4zMU16WmlXVU9RbVRGdUZ4T3ZzdHM4Y0RRcw?oc=5",
+    "summary": "Karnataka to roll out comprehensive data centre policy to support infra requirements of AI&nbsp;&nbsp;The Economic Times",
+    "category": "Policy & Strategy",
+    "raw_date": "2026-07-15",
+    "dedup_group_id": "GRP_KARNATAKA_036",
+    "collapsed_sources_count": 3,
+    "primary_source": "The Economic Times",
+    "other_sources": [
+      {
+        "source_name": "Deccan Herald",
+        "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNWtsQmFsOGtEbFVDck9pRzJ2cmdBRDBENVNfQlZncG5FVVRFZUlTbGoyOHNBVVdMRHdONHlqNFVIaExqYmNYZzhhclY0LVJmbnFlR29Ub04xTWZiZXBtSlBlYnBLRlJLdjJmOUlDcFZETFNQUmxOVklqeVBJQmhIUFN4Y0NSckNKRHI4NE85dEdSbExMLS1Kc19rcUlVUlJxT0RDNjhXYTR5OGdaVlluWmhzMDhxTjZ3?oc=5",
+        "headline": "Karnataka to roll out data centre policy to support infra needs of AI",
+        "date": "2026-07-15"
+      },
+      {
+        "source_name": "The New Indian Express",
+        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0dzZ1pzUVVCV05BNnJqaC1jd3dmTHBBQ3FIMVpYcUhqUjlDc2p2MVNvYzItbmNsSml5ZGlrMTJQVFYxQWdleGVsazB0VzhaaUdoQjNCelVXZ3l0Zl91R0FKekF2dldEZW1lYnlfbEJwYXEyakd6cm1TR1g4dzZIUGJYUl9fOW1lLUcyRTNsR2kzQVZLSm5BWHVQQThwZDNONzRZbjYtSdIBtAFBVV95cUxNajc0emdncUZUTWNLXzFTUnFJZ0RZYmk1OWpfemwtUFI1NmZja2dSMGtWRU56SEFGbndqM1dhcUVQbXNVMEk1WHNtWi1EUEQzYU9OVkJoTDI5S2Y0ODlJVUlORzVnbGQ0OEVFXy1VazhmV3E0bWlBVTczRTBYd29FVDYyUmJjQXpGWi1rTzl0LVRLQU5COGRiT2NoLXhPWWhGWDh1X0dZUDZBQ3ljbkZuOEFHWGI?oc=5",
+        "headline": "Karnataka set to unveil data centre policy",
+        "date": "2026-07-16"
+      },
+      {
+        "source_name": "The Economic Times",
+        "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQzdPc0NvSFRlUHFjSVBvS0o2VUJ0MXRLRkx0aV9XMGNvVENpQ2lsM1BjV0dubTFVVER1U2xwclFkLUdteGFQOWxTY3RGSlRfT2tfOTZ2bWRndF81RHV6WWpzTExDdjg2N2dWeWl6amF6Q2xUTHQ5LU9xd09wMk5JWUJPMmtkME5XM3R3UW5yTDdiNFFnbDl4VmR4SWVsRzZpcmpIWnNReHRlbl9WbXdFTXpCN3dRQXozQkpIU2VHcFhFb2VnekVYUTRWQnFoV2F6SEJqMXFCNTBIVUdOMl91X3FBdWRJc28zaVdmcDlUbThXczE5VXhQMWFOOFA0ZVhGMGo00gGIAkFVX3lxTE9Hel9ndEN1M1A0MlVwSlRGLWFGOHRfV0hRTnk2ampCbjhHWmxHbmVxemgxS2luX01SdjJ2X0xIaWJyZTZBMnF5T3pfazkzTVIxTGM0NGtSa0tQY2NuZVluY00wRlFpUFdnbDBwMnl0ZWtJMC1RNWQ1eDRxd1lDUjNZRGN5dW1Hb0VKXzVQclFVbGdRX3N0dEQ2Rk1ybTd4WXJfZko4Z3puUkMxRXVFNGJUNEduSnFfeV9KNFpXR1BFeENYYS05TWZQMzBEUmI3dnNzTUpCZTlxSEFLRkszYkE5dkVpbFRZeU9QX29iNU4zMU16WmlXVU9RbVRGdUZ4T3ZzdHM4Y0RRcw?oc=5",
+        "headline": "Karnataka to roll out comprehensive data centre policy to support infra requirements of AI",
+        "date": "2026-07-15"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_036",
+    "secondary_sources_summary": "Deccan Herald, The New Indian Express"
+  },
+  {
+    "state": "Karnataka",
+    "headline": "Karnataka plans govt-led AI university as state unveils broader artificial intelligence roadmap",
+    "date": "2026-07-15",
+    "date_precision": "exact",
+    "source_name": "Tech Observer Magazine",
+    "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdmZGZTN2QWxkcnNqUzJBZHQySnNORjRtTWlOcHRHUG8zYV8tTUdBTnRYT09rYWo1RmVhUlZXQ1VUYkM2cE9nRks5WGNoV3ZjbHdpNTNUOUNicThadXdPNFIwdDJWYlp2YVhiY2hEQWVRbXd5NmNtbjJmSkVBNEhCb0NLSXVoTzEzVGNDdVVtLUlEODF3MndKaUYyNGRudk9CUFVhMGd1NE1sWHJxRUhGd200NTZVM010aVNoNzZ1Q3VXSUxHdWxkM3AtLWRxMkxleVNn0gHYAUFVX3lxTE0zZUE1ZDB5WTR2MHJrcUhoWHFoLUF3dlk0ZTlrOXJRMGw5bUpVYjhTZUxBcXZsTW02ZEE5S0xyTjhoTVo1aW9rTVB2NlBvaXR3LUltaFduWnA3U2xUWGNZSlhtc3VaLV85S1ViYzJhYzR5VTdtNjVTMW9CR0tjRmljelZZeW1KRmhxSUJ4VVlsSzIwZGl1emlHUTZ6TTdDX0twV3E4a3l5eTVnNGZnUE45eWJPUEhtNkFRU2tTNk53LXBDS2dWQ1JoY29rdllvc0wzQWFkbC1hNQ?oc=5",
+    "summary": "Karnataka plans govt-led AI university as state unveils broader artificial intelligence roadmap&nbsp;&nbsp;Tech Observer Magazine",
+    "category": "Policy & Strategy",
+    "raw_date": "2026-07-15",
+    "dedup_group_id": "GRP_KARNATAKA_037",
+    "collapsed_sources_count": 1,
+    "primary_source": "Tech Observer Magazine",
+    "other_sources": [
+      {
+        "source_name": "Tech Observer Magazine",
+        "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdmZGZTN2QWxkcnNqUzJBZHQySnNORjRtTWlOcHRHUG8zYV8tTUdBTnRYT09rYWo1RmVhUlZXQ1VUYkM2cE9nRks5WGNoV3ZjbHdpNTNUOUNicThadXdPNFIwdDJWYlp2YVhiY2hEQWVRbXd5NmNtbjJmSkVBNEhCb0NLSXVoTzEzVGNDdVVtLUlEODF3MndKaUYyNGRudk9CUFVhMGd1NE1sWHJxRUhGd200NTZVM010aVNoNzZ1Q3VXSUxHdWxkM3AtLWRxMkxleVNn0gHYAUFVX3lxTE0zZUE1ZDB5WTR2MHJrcUhoWHFoLUF3dlk0ZTlrOXJRMGw5bUpVYjhTZUxBcXZsTW02ZEE5S0xyTjhoTVo1aW9rTVB2NlBvaXR3LUltaFduWnA3U2xUWGNZSlhtc3VaLV85S1ViYzJhYzR5VTdtNjVTMW9CR0tjRmljelZZeW1KRmhxSUJ4VVlsSzIwZGl1emlHUTZ6TTdDX0twV3E4a3l5eTVnNGZnUE45eWJPUEhtNkFRU2tTNk53LXBDS2dWQ1JoY29rdllvc0wzQWFkbC1hNQ?oc=5",
+        "headline": "Karnataka plans govt-led AI university as state unveils broader artificial intelligence roadmap",
+        "date": "2026-07-15"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_037",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Tamil Nadu",
+    "headline": "Kerala initiates use of artificial intelligence in improving governance; AI policy to be brought out",
+    "date": "2026-06-23",
+    "date_precision": "exact",
+    "source_name": "Deccan Herald",
+    "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSGMyT0lBdE4xS045bnBCVEV4d0Z0ZjBaMXVfMENLQVpNUWlFLXozRlZkdE55ZTVlZE03SU01QjhNSndJalRHbHFSOFpDUV9fUVVobkQ0dUxSb0NYTm9KZENDVDB6MmlZVFNKLVpuLWQ5cUFBVlljU1BVUEFlbFhsWjdSM1VFWEM2QWdrZnNWR2lPOTNLTlhEZk1sZnVsV3FUT1lfS0V2Wk9DRVE2Y19wWTM5WnBYdmZsZHVSd2hoZXhLR0pmVENXRVppeU13OFlJX2xfbF9XMmpRSkw5WTV6c1ZJbw?oc=5",
+    "summary": "Kerala initiates use of artificial intelligence in improving governance; AI policy to be brought out&nbsp;&nbsp;Deccan Herald",
+    "category": "Policy & Strategy",
+    "raw_date": "2026-06-23",
+    "dedup_group_id": "GRP_TAMILNADU_038",
+    "collapsed_sources_count": 1,
+    "primary_source": "Deccan Herald",
+    "other_sources": [
+      {
+        "source_name": "Deccan Herald",
+        "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSGMyT0lBdE4xS045bnBCVEV4d0Z0ZjBaMXVfMENLQVpNUWlFLXozRlZkdE55ZTVlZE03SU01QjhNSndJalRHbHFSOFpDUV9fUVVobkQ0dUxSb0NYTm9KZENDVDB6MmlZVFNKLVpuLWQ5cUFBVlljU1BVUEFlbFhsWjdSM1VFWEM2QWdrZnNWR2lPOTNLTlhEZk1sZnVsV3FUT1lfS0V2Wk9DRVE2Y19wWTM5WnBYdmZsZHVSd2hoZXhLR0pmVENXRVppeU13OFlJX2xfbF9XMmpRSkw5WTV6c1ZJbw?oc=5",
+        "headline": "Kerala initiates use of artificial intelligence in improving governance; AI policy to be brought out",
+        "date": "2026-06-23"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_038",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Tamil Nadu",
+    "headline": "Indian states are appointing AI Ministers. But do they matter? - Moneycontrol.com",
+    "date": "2026-06-06",
+    "date_precision": "exact",
+    "source_name": "Moneycontrol.com",
+    "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR2s1dXVfNzB0Wm00d2lZeXJWemRsSnM2R08ySEZfNXVYNjlVblU1VEtvQmhuTDhmdHhiS1VWM29tRUdUbVlIajJ3U0tCWlBPMWdDWWczcmdUbk9RbEROTTNRT1MwamNoUDlqdzdGUmR3bjByT182Mjl5aVEtS0lNcUZ6Rm41aUo0RDhWa3BkZEdnTTJxaC1rcE1GX3IxQXAxZWg2eG1LOFJlSFZ3OEdqZVkxZURlWmpSX2RrMTJ5NFNoT3ZZSy1rak5NbUQ4Mjda0gHWAUFVX3lxTE50aE5XbGtOS1FRaW5wRWZiYWE2RXlJYkFiZXZVdEQ4LUREYk1XLVZOTFRobXQyX2NFNlFWYkpHUXFWTHNhYS0tTjMzMjd2VDAtbWJmNGlXVC1yLVczb0Y0Vm5ORmRIREFYeDNRa2JhTEo5SjlqYWtYTDkxR3lPOWhOM3c4emxkZTlkUDhSbWt4QlIwYXJ4VUxjN3Y5ekM0b2pzeVdvMTRyVVRLU2luMkdrSVZldi1zSEN4c2hOcDh4RXFoUE9FTG5ZSTRxV3E3bUpuTHhpM1E?oc=5",
+    "summary": "Indian states are appointing AI Ministers. But do they matter?&nbsp;&nbsp;Moneycontrol.com",
+    "category": "Policy & Strategy",
+    "raw_date": "2026-06-06",
+    "dedup_group_id": "GRP_TAMILNADU_039",
+    "collapsed_sources_count": 1,
+    "primary_source": "Moneycontrol.com",
+    "other_sources": [
+      {
+        "source_name": "Moneycontrol.com",
+        "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR2s1dXVfNzB0Wm00d2lZeXJWemRsSnM2R08ySEZfNXVYNjlVblU1VEtvQmhuTDhmdHhiS1VWM29tRUdUbVlIajJ3U0tCWlBPMWdDWWczcmdUbk9RbEROTTNRT1MwamNoUDlqdzdGUmR3bjByT182Mjl5aVEtS0lNcUZ6Rm41aUo0RDhWa3BkZEdnTTJxaC1rcE1GX3IxQXAxZWg2eG1LOFJlSFZ3OEdqZVkxZURlWmpSX2RrMTJ5NFNoT3ZZSy1rak5NbUQ4Mjda0gHWAUFVX3lxTE50aE5XbGtOS1FRaW5wRWZiYWE2RXlJYkFiZXZVdEQ4LUREYk1XLVZOTFRobXQyX2NFNlFWYkpHUXFWTHNhYS0tTjMzMjd2VDAtbWJmNGlXVC1yLVczb0Y0Vm5ORmRIREFYeDNRa2JhTEo5SjlqYWtYTDkxR3lPOWhOM3c4emxkZTlkUDhSbWt4QlIwYXJ4VUxjN3Y5ekM0b2pzeVdvMTRyVVRLU2luMkdrSVZldi1zSEN4c2hOcDh4RXFoUE9FTG5ZSTRxV3E3bUpuTHhpM1E?oc=5",
+        "headline": "Indian states are appointing AI Ministers. But do they matter? - Moneycontrol.com",
+        "date": "2026-06-06"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_039",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Tamil Nadu",
+    "headline": "From river interlinking to AI governance, CM Vijay-led govt unveils ‘Vetri Thamizhagam’ vision for TN",
+    "date": "2026-06-18",
+    "date_precision": "exact",
+    "source_name": "DT Next",
+    "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdllkaU95XzFnZ3ZlODhvbUx4dWh4b1ZNWFNWdWlHSzBObmdLbEE4eWFzaV9LOVFRSDgzblB0UV9tNGRPY1pHeTAzUkV1amFwNE9WY1ZFVkF3XzF5aXpPa2hhNXFQR0V1WDlFa2dvQWJ5b1l4NzZjUGE5T0UyRC1HMGJOSUt6dFI0c0sxU0lFeFRQNURIaEVhanE2RWI1SXhtRi1OQUFoc2I2M3ZyU1gtRnNFZmZ4NXgwMUlSc2w5cVRkaFRIWG840gHUAUFVX3lxTE5zeE5JMUw4QTVpWkQ3SW9kdTNjbzN1NG9wbXdiM0hmOUlXNUhHTjI3Q3c1Z3Z6VzE0MmlrSXROcnFrQ1plR3FxcGZENkl6ejVKUVN3S0pselJ4dkVza25TaEowMnBfTlJMaF9xRjRuUTVKX2RaQTk5WEN6QktSV3BzUHdZcUs4YlVCeUYtTUpxQUswRHY4WHlTWXV0OU5OWmYxY2Y5V1pvU1drRmhxQ3haZzFQY1RocEYtaVJ1eVdUaTV2RXhaVC01ZXo2UXFab0Y2NWcy?oc=5",
+    "summary": "From river interlinking to AI governance, CM Vijay-led govt unveils ‘Vetri Thamizhagam’ vision for TN&nbsp;&nbsp;DT Next",
+    "category": "Policy & Strategy",
+    "raw_date": "2026-06-18",
+    "dedup_group_id": "GRP_TAMILNADU_040",
+    "collapsed_sources_count": 1,
+    "primary_source": "DT Next",
+    "other_sources": [
+      {
+        "source_name": "DT Next",
+        "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdllkaU95XzFnZ3ZlODhvbUx4dWh4b1ZNWFNWdWlHSzBObmdLbEE4eWFzaV9LOVFRSDgzblB0UV9tNGRPY1pHeTAzUkV1amFwNE9WY1ZFVkF3XzF5aXpPa2hhNXFQR0V1WDlFa2dvQWJ5b1l4NzZjUGE5T0UyRC1HMGJOSUt6dFI0c0sxU0lFeFRQNURIaEVhanE2RWI1SXhtRi1OQUFoc2I2M3ZyU1gtRnNFZmZ4NXgwMUlSc2w5cVRkaFRIWG840gHUAUFVX3lxTE5zeE5JMUw4QTVpWkQ3SW9kdTNjbzN1NG9wbXdiM0hmOUlXNUhHTjI3Q3c1Z3Z6VzE0MmlrSXROcnFrQ1plR3FxcGZENkl6ejVKUVN3S0pselJ4dkVza25TaEowMnBfTlJMaF9xRjRuUTVKX2RaQTk5WEN6QktSV3BzUHdZcUs4YlVCeUYtTUpxQUswRHY4WHlTWXV0OU5OWmYxY2Y5V1pvU1drRmhxQ3haZzFQY1RocEYtaVJ1eVdUaTV2RXhaVC01ZXo2UXFab0Y2NWcy?oc=5",
+        "headline": "From river interlinking to AI governance, CM Vijay-led govt unveils ‘Vetri Thamizhagam’ vision for TN",
+        "date": "2026-06-18"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_040",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Tamil Nadu",
+    "headline": "AI Ministry and CCTV Recording of Every Complaint: Tamil Nadu CM’s Big Push - The420.in",
+    "date": "2026-05-25",
+    "date_precision": "exact",
+    "source_name": "The420.in",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93NlcwUDRTQjJDZml3V3NTOHRXN1pOZ2VYbXoyQ1pUXzBOaGhqb2Nxc1NXOTRQUlRib0hOVXF5Mk15YXFMMFVVcUlIOG40VE5DZmJPTkdidy1jOWt3ZF93c1N6S2ZmNFJETjNHZ1c3TEs?oc=5",
+    "summary": "AI Ministry and CCTV Recording of Every Complaint: Tamil Nadu CM’s Big Push&nbsp;&nbsp;The420.in",
+    "category": "Policy & Strategy",
+    "raw_date": "2026-05-25",
+    "dedup_group_id": "GRP_TAMILNADU_041",
+    "collapsed_sources_count": 1,
+    "primary_source": "The420.in",
+    "other_sources": [
+      {
+        "source_name": "The420.in",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93NlcwUDRTQjJDZml3V3NTOHRXN1pOZ2VYbXoyQ1pUXzBOaGhqb2Nxc1NXOTRQUlRib0hOVXF5Mk15YXFMMFVVcUlIOG40VE5DZmJPTkdidy1jOWt3ZF93c1N6S2ZmNFJETjNHZ1c3TEs?oc=5",
+        "headline": "AI Ministry and CCTV Recording of Every Complaint: Tamil Nadu CM’s Big Push - The420.in",
+        "date": "2026-05-25"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_041",
+    "secondary_sources_summary": "None (Single Source)"
+  },
+  {
+    "state": "Tamil Nadu",
+    "headline": "Kerala Gets India's First AI Minister, Tamil Nadu May Be Next: What Will They Do? - news18.com",
+    "date": "2026-05-21",
+    "date_precision": "exact",
+    "source_name": "news18.com",
+    "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ3lWVWxpYXNSQlhYZjFzWVFzNTM0M0tOYkJvOU0tOVp0bDZXamZ0Sm4zNU4wV3ZpV1JBbEUxeDkxcmRBWENmMS1fZjExYVJkVkVJWFFGSGxUSjhSMDRpMWJBN25IX3pXNTNJeWZGY0xONDFUY185VnVDWjBicWs3UU55RUVhbExWTkpTbktiaXlnTGw1cW5jNjVGRzhGQmU4Ml9naVFLeHdKUzJJSnlZNHpVN0V6NHk3cUxXQmljS3BuUnNTVW1yNEJpUdIB0AFBVV95cUxNOXJtRTMzM1Q5UndHbzJfYVY0bGUtbUFsUjdtY0JIX0dkV3ZYaUdXa3NvdEc5NVlNVU1mOVZCREpaZUVZclhqaDdTal9iMFYzMGRPMHhHLTZoNS1ocFN2MU9xZEFqSE16clJtN0NLbmxjVXJrT1RscUlWbGJhaXVJNE8yRFVDb1JMeVVyTTZubFpVTnl4WjlKbzRqOTVNS0tCX0s0Sm9RMXVvNXNQQk5TZV92RXF1NE1MUHBkUGV5UmVuS2pQZFV4V3JLZmNrQlFO?oc=5",
+    "summary": "Kerala Gets India's First AI Minister, Tamil Nadu May Be Next: What Will They Do?&nbsp;&nbsp;news18.com",
+    "category": "Policy & Strategy",
+    "raw_date": "2026-05-21",
+    "dedup_group_id": "GRP_TAMILNADU_042",
+    "collapsed_sources_count": 1,
+    "primary_source": "news18.com",
+    "other_sources": [
+      {
+        "source_name": "news18.com",
+        "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ3lWVWxpYXNSQlhYZjFzWVFzNTM0M0tOYkJvOU0tOVp0bDZXamZ0Sm4zNU4wV3ZpV1JBbEUxeDkxcmRBWENmMS1fZjExYVJkVkVJWFFGSGxUSjhSMDRpMWJBN25IX3pXNTNJeWZGY0xONDFUY185VnVDWjBicWs3UU55RUVhbExWTkpTbktiaXlnTGw1cW5jNjVGRzhGQmU4Ml9naVFLeHdKUzJJSnlZNHpVN0V6NHk3cUxXQmljS3BuUnNTVW1yNEJpUdIB0AFBVV95cUxNOXJtRTMzM1Q5UndHbzJfYVY0bGUtbUFsUjdtY0JIX0dkV3ZYaUdXa3NvdEc5NVlNVU1mOVZCREpaZUVZclhqaDdTal9iMFYzMGRPMHhHLTZoNS1ocFN2MU9xZEFqSE16clJtN0NLbmxjVXJrT1RscUlWbGJhaXVJNE8yRFVDb1JMeVVyTTZubFpVTnl4WjlKbzRqOTVNS0tCX0s0Sm9RMXVvNXNQQk5TZV92RXF1NE1MUHBkUGV5UmVuS2pQZFV4V3JLZmNrQlFO?oc=5",
+        "headline": "Kerala Gets India's First AI Minister, Tamil Nadu May Be Next: What Will They Do? - news18.com",
+        "date": "2026-05-21"
+      }
+    ],
+    "is_canonical": true,
+    "record_id": "IN_AIPOL_042",
+    "secondary_sources_summary": "None (Single Source)"
+  }
+]
