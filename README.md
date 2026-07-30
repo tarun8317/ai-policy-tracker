@@ -135,4 +135,4 @@ This dashboard is a static web application and can be hosted for free on any pla
 ## 📄 Documentation & Rationale
 For a full walk-through of state prioritization, deduplication thresholds, date normalization, and architectural decisions, see [RATIONALE_NOTE.md](RATIONALE_NOTE.md).
 
-##website live link: http://[::]:8000/ 
+## website live link: http://[::]:8000/ 
