@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Policy Activity Across Indian States | Interactive Monitor</title>
+  <meta name="description" content="A real-time comprehensive tracker and pipeline monitoring AI-related policy activities, missions, CoEs, MoUs, and governance deployments across Indian states.">
+  <!-- Google Fonts: Outfit & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header Navbar -->
+    <header class="navbar glass">
+      <div class="nav-brand">
+        <div class="logo-icon">
+          <i class="fa-solid fa-brain-circuit"></i>
+        </div>
+        <div class="brand-text">
+          <h1>India AI Policy Monitor</h1>
+          <p class="subtitle">Tracking State AI Missions, CoEs, MoUs & Governance Deployments</p>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <span class="live-badge"><i class="fa-solid fa-circle-dot pulse"></i> Live Pipeline Data</span>
+        <div class="dropdown-export">
+          <button class="btn btn-primary" id="exportBtn">
+            <i class="fa-solid fa-download"></i> Download Dataset <i class="fa-solid fa-chevron-down ml-1"></i>
+          </button>
+          <div class="dropdown-menu" id="exportMenu">
+            <a href="data/ai_policy_indian_states.csv" download id="downloadCsvBtn"><i class="fa-solid fa-file-csv"></i> Download CSV (.csv)</a>
+            <a href="data/ai_policy_indian_states.xlsx" download id="downloadXlsxBtn"><i class="fa-solid fa-file-excel"></i> Download Excel (.xlsx)</a>
+            <a href="data/ai_policy_indian_states.json" download id="downloadJsonBtn"><i class="fa-solid fa-file-code"></i> Download JSON (.json)</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <!-- Top Metrics Dashboard -->
+      <section class="metrics-grid">
+        <div class="metric-card glass">
+          <div class="metric-icon cyan">
+            <i class="fa-solid fa-newspaper"></i>
+          </div>
+          <div class="metric-data">
+            <h3 id="statTotalPolicies">0</h3>
+            <p>Canonical Policy Events</p>
+          </div>
+        </div>
+
+        <div class="metric-card glass">
+          <div class="metric-icon purple">
+            <i class="fa-solid fa-map-location-dot"></i>
+          </div>
+          <div class="metric-data">
+            <h3 id="statActiveStates">0</h3>
+            <p>Active Indian States</p>
+          </div>
+        </div>
+
+        <div class="metric-card glass">
+          <div class="metric-icon emerald">
+            <i class="fa-solid fa-diagram-project"></i>
+          </div>
+          <div class="metric-data">
+            <h3 id="statCollapsedSources">0</h3>
+            <p>Duplicate Outlets Collapsed</p>
+          </div>
+        </div>
+
+        <div class="metric-card glass">
+          <div class="metric-icon amber">
+            <i class="fa-solid fa-layer-group"></i>
+          </div>
+          <div class="metric-data">
+            <h3 id="statTopCategory">-</h3>
+            <p>Leading Focus Category</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- View Selector & Filter Controls Bar -->
+      <section class="controls-section glass">
+        <div class="controls-top">
+          <!-- Search input -->
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input type="text" id="searchInput" placeholder="Search by state, headline, keyword, or MoU partner (e.g. Telangana, Google, AI City)...">
+            <button id="clearSearchBtn" class="clear-btn hidden"><i class="fa-solid fa-xmark"></i></button>
+          </div>
+
+          <!-- View Switcher Tabs -->
+          <div class="view-switcher">
+            <button class="view-btn active" id="btnCardView" data-view="card">
+              <i class="fa-solid fa-table-cells-large"></i> Cards
+            </button>
+            <button class="view-btn" id="btnTableView" data-view="table">
+              <i class="fa-solid fa-table"></i> Dataset Table
+            </button>
+          </div>
+        </div>
+
+        <!-- Filter Pills: States -->
+        <div class="filter-group">
+          <label><i class="fa-solid fa-location-dot"></i> Filter State:</label>
+          <div class="pill-container" id="stateFilterPills">
+            <!-- Dynamic state pills rendered by app.js -->
+          </div>
+        </div>
+
+        <!-- Filter Pills: Taxonomy Categories -->
+        <div class="filter-group">
+          <label><i class="fa-solid fa-tags"></i> Taxonomy Category:</label>
+          <div class="pill-container" id="categoryFilterPills">
+            <!-- Dynamic category pills rendered by app.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Results Count & Active Filters Summary Bar -->
+      <div class="results-header">
+        <div class="results-count">
+          Showing <span id="visibleCount">0</span> of <span id="totalCount">0</span> policy activities
+          <span id="activeFilterTags" class="active-filter-tags"></span>
+        </div>
+        <div class="sort-select-wrapper">
+          <label for="sortSelect"><i class="fa-solid fa-arrow-down-short-wide"></i> Sort by:</label>
+          <select id="sortSelect" class="select-input glass">
+            <option value="newest">Date (Newest First)</option>
+            <option value="oldest">Date (Oldest First)</option>
+            <option value="state">State (A to Z)</option>
+            <option value="duplicates">Coverage Count (Most Collapsed)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Main Display Container: Cards View -->
+      <section id="cardsView" class="cards-grid">
+        <!-- Rendered dynamically by app.js -->
+      </section>
+
+      <!-- Main Display Container: Table View -->
+      <section id="tableView" class="table-container glass hidden">
+        <div class="table-responsive">
+          <table class="dataset-table">
+            <thead>
+              <tr>
+                <th>Record ID</th>
+                <th>State</th>
+                <th>Category</th>
+                <th>Date</th>
+                <th>Headline & Summary</th>
+                <th>Primary Source</th>
+                <th>Collapsed Outlets</th>
+              </tr>
+            </thead>
+            <tbody id="datasetTableBody">
+              <!-- Rendered dynamically by app.js -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <!-- Collapsed Sources Drawer Modal -->
+    <div id="sourcesModal" class="modal-overlay hidden">
+      <div class="modal-content glass">
+        <div class="modal-header">
+          <div class="modal-title">
+            <i class="fa-solid fa-newspaper text-cyan"></i>
+            <h3 id="modalStateHeadline">Deduplicated Media Coverage</h3>
+          </div>
+          <button id="closeModalBtn" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="modal-body">
+          <div class="modal-record-summary" id="modalRecordSummary">
+            <!-- Record overview info -->
+          </div>
+          <h4 class="sources-list-title"><i class="fa-solid fa-link"></i> Collapsed News Sources (<span id="modalSourceCount">0</span>):</h4>
+          <div id="modalSourcesList" class="sources-list">
+            <!-- List of collapsed sources -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>India AI Policy Activity Pipeline & Dashboard &bull; Built with standard Python (Fetcher, Normalizer, Deduplicator) and Vanilla Web Stack.</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
